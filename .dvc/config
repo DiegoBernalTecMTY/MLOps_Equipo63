@@ -1,0 +1,4 @@
+[core]
+    remote = mi-s3-remoto
+['remote "mi-s3-remoto"']
+    url = s3://mlops-equipo-63/online_news_original.csv
