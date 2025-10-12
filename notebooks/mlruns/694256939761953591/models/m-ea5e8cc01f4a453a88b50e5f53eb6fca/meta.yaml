@@ -1,0 +1,10 @@
+artifact_location: \\mac\Home\Desktop\ML_ops_proyecto\MLOps_Equipo63\notebooks\mlruns/694256939761953591/models/m-ea5e8cc01f4a453a88b50e5f53eb6fca/artifacts
+creation_timestamp: 1760220579642
+experiment_id: '694256939761953591'
+last_updated_timestamp: 1760220669635
+model_id: m-ea5e8cc01f4a453a88b50e5f53eb6fca
+model_type: null
+name: final_model
+source_run_id: 92ae12864d9042e0b139dce2ffa5d46a
+status: 2
+status_message: null
