@@ -3,3 +3,4 @@
 
 # Virtual Environments
 venv/
+.ipynb_checkpoints/

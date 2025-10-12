@@ -13,3 +13,4 @@ evidently
 sdv
 deepchecks
 notebook
+dvc[s3]
